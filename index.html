@@ -19,7 +19,7 @@
       <input type="hidden" name="company" value="대기업/공기업 지원"><input type="hidden" name="question" value="지원동기 및 직무 역량 (1000자)"><input type="hidden" name="experience" value="무료 글자수 세기에서 바로 요청하는 STAR 구조 자소서 첨삭 리포트">
       <input type="hidden" name="lang" value="ko">
       <input type="hidden" name="consent" value="on">
-      <input type="hidden" name="website" value="">
+      <input type="hidden" name="website" value="" autocomplete="off" tabindex="-1">
       <input type="hidden" name="utm_source" value="gh-jaso">
       <input type="email" name="email" placeholder="이메일 (선택 · 사본 수령용)" style="padding:6px 9px;border-radius:6px;border:1px solid #93c5fd;font-size:12px;min-width:170px;color:#0f172a;">
       <button type="submit" name="plan" value="free" style="background:#22c55e;color:#052e16;font-weight:800;border:none;border-radius:6px;padding:6px 11px;cursor:pointer;font-size:12px;">무료 1클릭 첨삭 (5초)</button>
@@ -42,7 +42,7 @@
   <div style="font-weight:800;font-size:15px;margin-bottom:6px;">⚡ 방금 진단한 자소서, 5초 자동 첨삭·합격 뼈대 받기 (이메일 없이 즉시 열람)</div>
   <div style="font-size:13px;color:#dbeafe;margin-bottom:10px;">위 입력칸의 글이 자동 연동됩니다. 진부한 표현 교정·직무 수치화·문항 의도 대조 리포트를 5초 만에 바로 확인하세요.</div>
   <form novalidate id="cs-r35-jaso-form" method="post" action="https://4eok.185.8.106.224.sslip.io/h/M107/order" target="_blank" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;">
-    <input type="hidden" name="website" value="">
+    <input type="hidden" name="website" value="" autocomplete="off" tabindex="-1">
     <input type="hidden" name="consent" value="on">
     <input type="hidden" name="lang" value="ko">
     <input type="hidden" name="utm_source" value="gh-jaso-result">
@@ -224,6 +224,32 @@ if(tx)tx.addEventListener('input',sync);sync();
     window.open('https://4eok.185.8.106.224.sslip.io/h/' + hyp + '?utm_source=' + src + '&utm_medium=result-1tap', '_blank');
     return false;
   };
+})();
+</script>
+<script data-cs-r49-hp-guard="1">
+(function(){
+  if (window.__csR49HpGuard) return;
+  window.__csR49HpGuard = true;
+  function clearHp(root){
+    if (navigator.webdriver) return;
+    var list = (root || document).querySelectorAll('input[name="website"]');
+    for (var i = 0; i < list.length; i++) {
+      var hp = list[i];
+      if (hp.type !== 'hidden') hp.type = 'hidden';
+      hp.setAttribute('autocomplete', 'off');
+      hp.setAttribute('tabindex', '-1');
+      hp.value = '';
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function(){ clearHp(document); });
+  } else {
+    clearHp(document);
+  }
+  document.addEventListener('submit', function(e){
+    if (navigator.webdriver) return;
+    clearHp(e.target || document);
+  }, true);
 })();
 </script>
 </body></html>
