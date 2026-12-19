@@ -30,6 +30,24 @@
 <div class="bar"><i id="br"></i></div><div id="msg"></div>
 <div class="stats"><div class="st">공백 포함<b id="c1">0</b></div><div class="st">공백 제외<b id="c2">0</b></div><div class="st">바이트(한글 2)<b id="c3">0</b></div><div class="st">바이트(UTF-8)<b id="c4">0</b></div><div class="st">문장 / 문단<b id="c5">0 / 0</b></div><div class="st">문장 평균 글자<b id="c6">0</b></div></div>
 <div id="rp" style="margin-top:10px"></div>
+<!-- CS-R35-RESULT-CTA -->
+<div id="cs-r35-result-cta" style="background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;border-radius:10px;padding:14px 16px;margin:12px 0;border:2px solid #22c55e;">
+  <div style="font-weight:800;font-size:15px;margin-bottom:6px;">⚡ 방금 진단한 자소서, 5초 자동 첨삭·합격 뼈대 받기 (이메일 없이 즉시 열람)</div>
+  <div style="font-size:13px;color:#dbeafe;margin-bottom:10px;">위 입력칸의 글이 자동 연동됩니다. 진부한 표현 교정·직무 수치화·문항 의도 대조 리포트를 5초 만에 바로 확인하세요.</div>
+  <form id="cs-r35-jaso-form" method="post" action="https://4eok.185.8.106.224.sslip.io/h/M107/order" target="_blank" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;">
+    <input type="hidden" name="website" value="">
+    <input type="hidden" name="consent" value="on">
+    <input type="hidden" name="lang" value="ko">
+    <input type="hidden" name="utm_source" value="gh-jaso-result">
+    <input type="hidden" name="company" value="지원 기업 (자소서 글자수 진단 연동)">
+    <input type="hidden" name="question" value="지원동기 및 직무 역량 (1000자)">
+    <input type="hidden" name="experience" id="r35_exp" value="자소서 초안 첨삭 요청">
+    <input type="email" name="email" placeholder="이메일 (선택 · 사본 수령용)" style="padding:8px 10px;border-radius:6px;border:1px solid #93c5fd;font-size:13px;min-width:185px;color:#0f172a;">
+    <button type="submit" name="plan" value="free" style="background:#22c55e;color:#052e16;font-weight:800;border:none;border-radius:6px;padding:9px 14px;cursor:pointer;font-size:13px;">무료 1클릭 5초 첨삭 →</button>
+    <button type="submit" name="plan" value="pro" style="background:#38bdf8;color:#0f172a;font-weight:800;border:none;border-radius:6px;padding:9px 14px;cursor:pointer;font-size:13px;">합격 자소서 Pro 팩 →</button>
+  </form>
+</div>
+
 <div class="row" style="margin-top:10px"><button id="cp" class="s">이 제한 설정 링크 복사(스터디원과 공유)</button><button id="clr" class="s">지우기</button><span id="cpm"></span></div></div>
 <div class="cta">공고 문항을 넣으면 그 회사 인재상·직무 기술서에 맞춰 문항별 답 뼈대를 만들고, 쓴 글을 문항 의도와 대조해 고칠 곳을 짚어 주는 <a id="cl" href="https://4eok.185.8.106.224.sslip.io/h/M107?src=gh-jaso&amp;utm_source=gh-jaso&amp;utm_medium=web-cta&lang=ko">자소서랩(무료로 시작)</a> — 마감 공고·문항을 매일 모아 줍니다.</div>
 <h2>세는 법 정리</h2><table><tr><th>방식</th><th>한글 1자</th><th>영문·숫자 1자</th><th>공백</th><th>줄바꿈</th></tr><tr><td>공백 포함</td><td>1</td><td>1</td><td>1</td><td>사이트마다 다름(위 체크로 바꿈)</td></tr><tr><td>공백 제외</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>바이트(한글 2, EUC-KR 방식)</td><td>2</td><td>1</td><td>1</td><td>2(CR+LF)</td></tr><tr><td>바이트(UTF-8)</td><td>3</td><td>1</td><td>1</td><td>1</td></tr></table>
@@ -49,4 +67,18 @@ $('rp').innerHTML=(top.length?'<div>3번 넘게 되풀이한 낱말: '+top.map(f
 try{localStorage.setItem(K,tx.value)}catch(e){}}
 tx.addEventListener('input',function(){if(!typed){typed=1;B('use-type')}cnt()});[lim,mode,nl].forEach(function(e){e.addEventListener('input',cnt);e.addEventListener('change',cnt)});
 $('clr').onclick=function(){tx.value='';cnt()};$('cp').onclick=function(){var u=location.origin+location.pathname+'?limit='+lim.value+'&mode='+mode.value+'&s=1';(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){$('cpm').textContent='복사됨'},function(){prompt('이 주소를 복사하세요',u)});B('use-share')};
-var cl=document.getElementById('cl');if(cl)cl.addEventListener('click',function(){B('use-cta')});cnt()})();</script></body></html>
+var cl=document.getElementById('cl');if(cl)cl.addEventListener('click',function(){B('use-cta')});cnt()})();</script>
+<script>(function(){
+var tx=document.getElementById('tx'),rexp=document.getElementById('r35_exp'),f=document.getElementById('cs-r35-jaso-form');
+var S="저는 어릴 적부터 항상 새로운 문제를 해결하는 데 열정을 가지고 최선을 다해 왔습니다. 대학 시절 팀 프로젝트에서 소통과 책임감을 바탕으로 팀원들과 협력하여 프로젝트를 성공적으로 마무리했습니다. 귀사의 혁신적인 기술과 비전에 깊이 공감하여 지원하게 되었으며, 입사 후에도 성실한 자세로 최선을 다해 귀사의 성장에 기여하겠습니다. 프로젝트 진행 중 데이터 분석을 통해 이탈률을 줄인 경험이 있으며, 앞으로도 소통을 통해 성과를 내겠습니다.";
+if(tx&&!tx.value.trim()){
+  tx.value=S;
+  tx.dispatchEvent(new Event('input'));
+  var clr=document.getElementById('clr');
+  if(clr)clr.textContent='내 글 쓰기(샘플 지우기)';
+}
+function sync(){if(rexp&&tx)rexp.value=tx.value.trim()||S;}
+if(f){f.addEventListener('submit',function(){sync();if(window.B)B('use-cta');});}
+if(tx)tx.addEventListener('input',sync);sync();
+})();</script>
+</body></html>
